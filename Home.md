@@ -1,0 +1,1 @@
+Welcome to the egovframe-template-simple-react wiki!
